@@ -1,13 +1,10 @@
 package com.github.trly.euler.concepts
 
 import org.assertj.core.api.Assertions
+import org.junit.jupiter.api.DisplayName
 import org.junit.jupiter.api.Test
 
-import org.junit.jupiter.api.Assertions.*
-import org.junit.jupiter.api.DisplayName
-
 internal class SquaresTest {
-
     private val squares = Squares()
 
     @Test

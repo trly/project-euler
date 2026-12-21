@@ -7,5 +7,9 @@ val squares: Squares = Squares()
 
 fun main() {
     print(getProblem(6))
-    print("The difference between the sum of the squares of the first one hundred natural numbers and the square of the sums is: ${squares.squareOfSumUpTo(100) - squares.sumOfSquaresUpTo(100)}")
+    val difference = squares.squareOfSumUpTo(100) - squares.sumOfSquaresUpTo(100)
+    print(
+        "The difference between the sum of the squares of the first one hundred " +
+            "natural numbers and the square of the sums is: $difference",
+    )
 }

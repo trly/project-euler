@@ -1,7 +1,10 @@
 package com.github.trly.euler.concepts
 
 class Fibonacci {
-    fun getSequence(initialTerm: Long, maxTermValue: Long): List<Long> {
+    fun getSequence(
+        initialTerm: Long,
+        maxTermValue: Long,
+    ): List<Long> {
         val fibSeq: MutableList<Long> = mutableListOf(initialTerm, (initialTerm + initialTerm))
 
         while (fibSeq[fibSeq.lastIndex] < maxTermValue) {

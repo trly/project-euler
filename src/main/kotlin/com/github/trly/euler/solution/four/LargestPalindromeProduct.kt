@@ -21,4 +21,3 @@ fun main() {
     }
     print(palindromes.maxWith { x, y -> x.value.compareTo(y.value) })
 }
-
