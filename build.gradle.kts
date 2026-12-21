@@ -1,7 +1,7 @@
-import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
-
 plugins {
-    kotlin("jvm") version "2.1.21"
+    kotlin("jvm") version "2.5.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
+    id("dev.detekt") version "2.0.0-alpha.8"
 }
 
 group = "com.github.trly"
@@ -28,6 +28,12 @@ tasks.test {
 
 kotlin {
     jvmToolchain {
-        languageVersion.set(JavaLanguageVersion.of(21))
+        languageVersion.set(JavaLanguageVersion.of(25))
     }
+}
+
+detekt {
+    buildUponDefaultConfig = true
+    parallel = true
+    config.setFrom("config/detekt/detekt.yml")
 }

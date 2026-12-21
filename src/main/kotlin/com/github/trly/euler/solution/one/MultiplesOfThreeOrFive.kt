@@ -4,7 +4,7 @@ fun main() {
     println("Largest number to calculate multiples of: ")
     val lessThanEqual = readln().toLong()
     println("Multiples to find, comma separated. [EX: 2,3,5]: ")
-    val multiplesOf = readln().split(",").map{ it.toLong() }
+    val multiplesOf = readln().split(",").map { it.toLong() }
     val multiples: MutableList<Long> = mutableListOf()
 
     for (i in 1 until lessThanEqual) {

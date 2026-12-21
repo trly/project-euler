@@ -6,7 +6,6 @@ import org.junit.jupiter.api.Test
 import java.math.BigInteger
 
 class AdditionTest {
-
     private val addition: Addition = Addition()
 
     @Test

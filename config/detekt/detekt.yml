@@ -1,0 +1,13 @@
+# Project Euler solutions use many literal constants and long inline data.
+style:
+  MagicNumber:
+    active: false
+  MaxLineLength:
+    active: false
+  WildcardImport:
+    active: false
+  NewLineAtEndOfFile:
+    active: false
+complexity:
+  LongMethod:
+    active: false

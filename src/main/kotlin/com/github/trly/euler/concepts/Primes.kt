@@ -4,7 +4,6 @@ import kotlin.math.sqrt
 
 class Primes {
     fun getPrimeFactors(number: Long): List<Long> {
-
         val factors: MutableList<Long> = mutableListOf()
         var n = number
 
@@ -23,7 +22,5 @@ class Primes {
         return factors
     }
 
-    fun getLargestPrimeFactor(number: Long): Long {
-        return getPrimeFactors(number).max()
-    }
+    fun getLargestPrimeFactor(number: Long): Long = getPrimeFactors(number).max()
 }
